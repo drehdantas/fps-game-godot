@@ -29,3 +29,7 @@ mesh = SubResource( 2 )
 material/0 = null
 
 [node name="Timer" type="Timer" parent="."]
+
+[node name="RayCast" type="RayCast" parent="."]
+enabled = true
+exclude_parent = true

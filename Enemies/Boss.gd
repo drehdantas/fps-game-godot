@@ -1,11 +1,11 @@
 extends KinematicBody
 
 # stats
-var health : int = 10
+var health : int = 200
 var moveSpeed : float = 5.0
 
 # attacking
-var damage : int = 5
+var damage : int = 20
 var attackRate : float = 1.0
 var attackDist : float = 2.0
 

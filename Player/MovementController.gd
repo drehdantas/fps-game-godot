@@ -20,8 +20,13 @@ onready var gravity = (ProjectSettings.get_setting("physics/3d/default_gravity")
 		* gravity_multiplier)
 		
 
-var curHp : int = 10
-var maxHp : int = 10
+var curHp : int = 100
+var maxHp : int = 100
+
+onready var ui = get_node("/root/L_Main/CanvasLayer/GameUI")
+
+func _ready():
+	ui.update_health(curHp, maxHp)
 
 # Called every physics tick. 'delta' is constant
 func _physics_process(delta) -> void:
@@ -94,7 +99,7 @@ func accelerate(delta: float) -> void:
 # called when an enemy damages us
 func take_damage (damage):
 	curHp -= damage
-#	ui.update_health_bar(curHp, maxHp)
+	ui.update_health(curHp, maxHp)
 	if curHp <= 0:
 		die()
 	pass

@@ -9,6 +9,7 @@
 [ext_resource path="res://Enemies/Enemy.tscn" type="PackedScene" id=7]
 [ext_resource path="res://Enemies/Boss.tscn" type="PackedScene" id=8]
 [ext_resource path="res://Pickups/PickupAmmo.tscn" type="PackedScene" id=9]
+[ext_resource path="res://UI/GameUI.tscn" type="PackedScene" id=10]
 
 [node name="L_Main" type="Spatial"]
 script = ExtResource( 4 )
@@ -154,3 +155,7 @@ directional_shadow_max_distance = 250.0
 
 [node name="PickupAmmo" parent="." instance=ExtResource( 9 )]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.23131, 5.05938, -18.0113 )
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="GameUI" parent="CanvasLayer" instance=ExtResource( 10 )]
